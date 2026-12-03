@@ -119,8 +119,4 @@
   line-height: 120%;
 }
 
-.motorcycles-request .request-agreement {
-  display: grid;
-  grid-template-columns: 24px 1fr;
-  line-height: 108%;
-}
+
