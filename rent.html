@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Условия аренды — RIDE</title>
+
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/normalize.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/rent.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="rent-first-screen">
+        <header class="header">
+          <a href="#home" class="logo">
+            <img src="images/logo.png" alt="RIDE" />
+          </a>
+          <nav class="nav">
+            <ul class="nav-list">
+              <li><a href="#home" class="nav-link">Главная</a></li>
+              <li><a href="motorcycles.html" class="nav-link">Мотоциклы</a></li>
+              <li><a href="rent.html" class="nav-link">Условия</a></li>
+              <li><a href="about.html" class="nav-link">О компании</a></li>
+              <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <section class="hero rent-container">
+          <h1>Условия<br/>аренды</h1>
+          <p>Прозрачные условия, понятный процесс<br/>и поддержка на каждом этапе.</p>
+        </section>
+        <img class="rent-hero-image" src="images/rent-hero.png" alt="" />
+      </div>
+
+      <section class="rent-container rent-section">
+        <h2>Основные условия</h2>
+        <p class="rent-intro">Коротко о требованиях к водителю, документах,<br/>залоге и порядке аренды</p>
+
+        <ul class="rent-terms">
+          <li>
+            <img src="images/rent-person.svg" alt="" />
+            <h3>Возраст и стаж</h3>
+            <p>Аренда доступна водителям от 21 года со стажем от 2 лет.</p>
+          </li>
+          <li>
+            <img src="images/rent-document.svg" alt="" />
+            <h3>Документы</h3>
+            <p>Необходимы паспорт и водительское удостоверение.</p>
+          </li>
+          <li>
+            <img src="images/rent-coins.svg" alt="" />
+            <h3>Залог</h3>
+            <p>Размер залога зависит от выбранной модели мотоцикла.</p>
+          </li>
+          <li>
+            <img src="images/rent-key.svg" alt="" />
+            <h3>Получение и возврат</h3>
+            <p>Мотоцикл выдаётся и возвращается в согласованное время.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="rent-steps">
+        <img class="rent-steps-photo" src="images/rent-bike.png" alt=""/>
+        <div class="rent-steps-text">
+          <h2>Всего 4 шага</h2>
+          <ol class="rent-steps-list">
+            <li>
+              <h3>Оставить заявку</h3>
+              <p>Заполните форму на сайте, указав желаемую модель и даты аренды.</p>
+            </li>
+            <li>
+              <h3>Подтвердите детали</h3>
+              <p>Менеджер свяжется с вами, уточнит детали и забронирует мотоцикл.</p>
+            </li>
+            <li>
+              <h3>Подпишите договор</h3>
+              <p>При получении мотоцикла мы оформим договор аренды.</p>
+            </li>
+            <li>
+              <h3>Отправляйтесь в путь</h3>
+              <p>Получите мотоцикл и наслаждайтесь свободой на дороге.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="rent-container rent-section rent-faq">
+        <h2>Ответы<br/>на важное</h2>
+        <ul class="faq-list">
+          <li>
+            <button class="faq-question" type="button" onclick="this.parentElement.classList.toggle('open')"> Можно ли выезжать за пределы города? <img src="images/rent-plus.svg" alt="" /> </button>
+            <p class="faq-answer">Согласуйте поездку за город с менеджером перед бронированием. Он уточнит условия для вашего маршрута.</p>
+          </li>
+          <li>
+            <button class="faq-question" type="button" onclick="this.parentElement.classList.toggle('open')"> Что делать в случае поломки? <img src="images/rent-plus.svg" alt="" /> </button>
+            <p class="faq-answer">Остановитесь в безопасном месте и позвоните по номеру из договора. Мы подскажем, что делать дальше.</p>
+          </li>
+          <li>
+            <button class="faq-question" type="button" onclick="this.parentElement.classList.toggle('open')"> Предоставляете ли вы экипировку? <img src="images/rent-plus.svg" alt="" /> </button>
+            <p class="faq-answer">При бронировании уточните у менеджера, есть ли нужная вам экипировка и подходящий размер.</p>
+          </li>
+          <li>
+            <button class="faq-question" type="button" onclick="this.parentElement.classList.toggle('open')"> Какие способы оплаты доступны? <img src="images/rent-plus.svg" alt="" /> </button>
+            <p class="faq-answer">Доступные способы оплаты и внесения залога уточните у менеджера при подтверждении брони.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="request rent-container rent-questions" id="request">
+        <div class="request-header">
+          <h2>Остались<br/>вопросы?</h2>
+          <p>Оставь заявку — мы свяжемся, подскажем<br/>и поможем подобрать мотоцикл.</p>
+        </div>
+
+        <form class="request-form">
+          <div class="name-phone">
+            <input type="text" name="first-name" placeholder="Ваше имя" />
+            <input type="text" name="last-name" placeholder="Ваш телефон" />
+          </div>
+
+          <div class="select-wrapper">
+            <select name="motorcycle" class="request-select" required>
+              <option value="" disabled selected>
+                Выберите модель мотоцикла
+              </option>
+              <option value="honda-cb500f">Honda CB500F</option>
+              <option value="yamaha-mt03">Yamaha MT-03</option>
+              <option value="kawasaki-z400">Kawasaki Z400</option>
+              <option value="ktm-390-duke">KTM 390 Duke</option>
+              <option value="kawasaki-ninja-400">Kawasaki Ninja 400</option>
+              <option value="honda-rebel-500">Honda Rebel 500</option>
+              <option value="honda-cb500x">Honda CB500X</option>
+              <option value="yamaha-xsr700">Yamaha XSR700</option>
+              <option value="royal-enfield-meteor-350">
+                Royal Enfield Meteor 350
+              </option>
+            </select>
+            <div class="select-arrow"></div>
+          </div>
+          <input type="text" name="comment" placeholder="Комментарий" />
+
+          <button type="button" class="request-button" onclick="this.classList.add('sent'); this.textContent='Заявка отправлена!';"> Оставить заявку </button>
+
+          <label class="request-agreement">
+            <input type="checkbox" name="agreement" required />
+              Нажимая кнопку, вы соглашаетесь с нашей
+              <a href="#privacy">политикой конфиденциальности.</a>
+          </label>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-about">
+          <img src="images/logo-white.png" alt="RIDE" />
+          <p>Свобода движения — <br/>без лишних условий. <br/>Выбирай мотоцикл<br/>и отправляйся в путь.</p>
+        </div>
+
+        <nav class="footer-nav">
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="motorcycles.html">Мотоциклы</a></li>
+            <li><a href="rent.html">Условия</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contacts">
+          <h3>Контакты</h3>
+
+          <div class="footer-contact">
+            <img src="images/phone-white.svg" alt="" />
+            <p>+7 999 123-45-67</p>
+          </div>
+
+          <div class="footer-contact">
+            <img src="images/mail-white.svg" alt="" />
+            <p>info@ride.ru</p>
+          </div>
+
+          <div class="footer-contact">
+            <img src="images/location-white.svg" alt="" />
+            <p>г. Санкт-Петербург<br/>ул. Невский пр., 123</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 RIDE. Все права защищены.</p>
+        <p>Свобода ближе, чем кажется</p>
+      </div>
+    </footer>
+  </body>
+</html>

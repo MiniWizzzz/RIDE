@@ -1,0 +1,44 @@
+.about-first-screen {
+  height: 430px;
+  background-image: url("../images/about-hero.png");
+  background-position: left bottom;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+
+.about-label,
+.about-request a {
+  color: #1c3ed8;
+}
+
+.about-stats {
+  background-image: url("../images/about-stats.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about-request .form-select {
+  background-image: url("../images/about-select.svg");
+  background-size: 25px auto;
+}
+
+.about-request .form-check-input:not(:checked) {
+  background-image: url("../images/about-checkbox.svg");
+}
+
+.about-request .btn-primary {
+  background-color: #1c3ed8;
+  border-color: #1c3ed8;
+}
+
+.about-request .btn-primary:hover {
+  background-color: #3f62ff;
+  border-color: #3f62ff;
+}
+
+.about-request .btn-primary.sent,
+.about-request .btn-primary.sent:hover {
+  background-color: #080A10;
+  border-color: #080A10;
+}

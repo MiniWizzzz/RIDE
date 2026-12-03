@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Контакты — RIDE</title>
+
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/normalize.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/contacts.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="contacts-first-screen">
+        <header class="header">
+          <a href="index.html#home" class="logo">
+            <img src="images/logo.png" alt="RIDE" />
+          </a>
+          <nav class="nav">
+            <ul class="nav-list">
+              <li><a href="index.html#home" class="nav-link">Главная</a></li>
+              <li><a href="motorcycles.html" class="nav-link">Мотоциклы</a></li>
+              <li><a href="rent.html" class="nav-link">Условия</a></li>
+              <li><a href="about.html" class="nav-link">О компании</a></li>
+              <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <section class="hero">
+          <h1>Контакты</h1>
+          <p>Ответим на ваши вопросы,<br/>поможем с выбором мотоцикла<br/>и подскажем все детали аренды.</p>
+        </section>
+        <img class="contacts-hero-image" src="images/contacts-hero.png" alt=""/>
+      </div>
+
+      <section class="site-container contacts-row">
+        <ul class="contacts-list">
+          <li>
+            <img src="images/contacts-phone.svg" alt="" />
+            <div>
+              <p>+7 999 123-45-67</p>
+              <p class="contacts-note">Ежедневно с 9:00 до 21:00</p>
+            </div>
+          </li>
+          <li>
+            <img src="images/contacts-mail.svg" alt="" />
+            <div>
+              <p>info@ride.ru</p>
+              <p class="contacts-note">Ответим в течение дня</p>
+            </div>
+          </li>
+          <li>
+            <img src="images/contacts-pin.svg" alt="" />
+            <div>
+              <p>г. Санкт-Петербург, ул. Невский пр., 123</p>
+              <p class="contacts-note">Наш офис и пункт выдачи мотоциклов</p>
+            </div>
+          </li>
+        </ul>
+
+        <iframe
+          class="contacts-map"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=30.3682941%2C59.9258119%2C30.3802941%2C59.9288119&amp;layer=mapnik&amp;marker=59.9273119%2C30.3742941"
+          title="Карта - Невский проспект, 123, Санкт-Петербург"
+        ></iframe>
+      </section>
+
+      <section class="site-container contacts-row">
+        <div class="contacts-hours">
+          <h2>График работы</h2>
+          <p class="contacts-time">Ежедневно<br/>с 9:00 до 21:00</p>
+          <p>Выдаём и принимаем мотоциклы по предварительной договорённости.</p>
+        </div>
+        <img class="contacts-office" src="images/contacts-office.png" alt="Вход в офис RIDE"/>
+      </section>
+
+      <section class="request" id="request">
+        <div class="request-header">
+          <h2>Остались<br/>вопросы?</h2>
+          <p>Оставь заявку — мы свяжемся, подскажем<br/>и поможем подобрать мотоцикл.</p>
+        </div>
+
+        <form class="request-form">
+          <div class="name-phone">
+            <input type="text" name="first-name" placeholder="Ваше имя" />
+            <input type="text" name="last-name" placeholder="Ваш телефон" />
+          </div>
+
+          <div class="select-wrapper">
+            <select name="motorcycle" class="request-select" required>
+              <option value="" disabled selected>Выберите модель мотоцикла</option>
+              <option value="honda-cb500f">Honda CB500F</option>
+              <option value="yamaha-mt03">Yamaha MT-03</option>
+              <option value="kawasaki-z400">Kawasaki Z400</option>
+              <option value="ktm-390-duke">KTM 390 Duke</option>
+              <option value="kawasaki-ninja-400">Kawasaki Ninja 400</option>
+              <option value="honda-rebel-500">Honda Rebel 500</option>
+              <option value="honda-cb500x">Honda CB500X</option>
+              <option value="yamaha-xsr700">Yamaha XSR700</option>
+              <option value="royal-enfield-meteor-350">Royal Enfield Meteor 350</option>
+            </select>
+            <div class="select-arrow"></div>
+          </div>
+          <input type="text" name="comment" placeholder="Комментарий" />
+
+          <button type="button" class="request-button" onclick="this.classList.add('sent'); this.textContent='Заявка отправлена!';"> Оставить заявку </button>
+
+          <label class="request-agreement">
+            <input type="checkbox" name="agreement" required />
+              Нажимая кнопку, вы соглашаетесь с нашей <a href="#privacy">политикой конфиденциальности.</a>
+          </label>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-about">
+          <img src="images/logo-white.png" alt="RIDE" />
+          <p>Свобода движения — <br/>без лишних условий.<br/>Выбирай мотоцикл<br/>и отправляйся в путь.</p>
+        </div>
+
+        <nav class="footer-nav">
+          <ul>
+            <li><a href="index.html#home">Главная</a></li>
+            <li><a href="motorcycles.html">Мотоциклы</a></li>
+            <li><a href="rent.html">Условия</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contacts">
+          <h3>Контакты</h3>
+
+          <div class="footer-contact">
+            <img src="images/phone-white.svg" alt="" />
+            <p>+7 999 123-45-67</p>
+          </div>
+
+          <div class="footer-contact">
+            <img src="images/mail-white.svg" alt="" />
+            <p>info@ride.ru</p>
+          </div>
+
+          <div class="footer-contact">
+            <img src="images/location-white.svg" alt="" />
+            <p>г. Санкт-Петербург<br/>ул. Невский пр., 123</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 RIDE. Все права защищены.</p>
+        <p>Свобода ближе, чем кажется</p>
+      </div>
+    </footer>
+  </body>
+</html>
