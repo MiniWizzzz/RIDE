@@ -27,12 +27,15 @@ body {
   height: auto;
 }
 
+.header-wrapper {
+  background-color: #ffffff;
+}
+
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 20px 0px 20px 0px;
-  background-color: #ffffff;
 }
 
 .nav-list {
